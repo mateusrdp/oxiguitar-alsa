@@ -1,5 +1,5 @@
 {
-  "interface": "2.0",
+  "interface": "3.0",
   "id": "oxiguitar.audio-alsa",
   "name": "ALSA audio",
   "version": "0.3.0",
