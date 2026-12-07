@@ -2,7 +2,7 @@
   "interface": "3.0",
   "id": "oxiguitar.audio-alsa",
   "name": "ALSA audio",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Plays OxiGuitar's sound through ALSA, Linux's own sound system: the fallback where PipeWire isn't running.",
   "authors": [
     "The OxiGuitar contributors"
