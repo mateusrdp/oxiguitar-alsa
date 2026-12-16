@@ -14,7 +14,7 @@ The manual is at <https://mateusrdp.github.io/oxiguitar-alsa/>. Its source is in
 
 ## Install
 
-Every [release](https://github.com/mateusrdp/oxiguitar-alsa/releases) holds a zip per Linux processor (x86_64 and ARM64), a `.deb` and an `.rpm` for each, and a `SHA256SUMS` file. The [manual's install page](https://mateusrdp.github.io/oxiguitar-alsa/install.html) says which one to use and how to keep it updated. The plugin needs OxiGuitar 0.25 or later (the plugin asks for interface 3.0).
+Every [release](https://github.com/mateusrdp/oxiguitar-alsa/releases) holds a zip per Linux processor (x86_64 and ARM64), a `.deb` and an `.rpm` for each, and a `SHA256SUMS` file. The [manual's install page](https://mateusrdp.github.io/oxiguitar-alsa/install.html) says which one to use and how to keep it updated. The plugin needs OxiGuitar 0.29 or later (plugin interface 3.3).
 
 ## Build and test
 
